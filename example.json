@@ -1,0 +1,8 @@
+[
+  {"op":"new","id":"place","ports":{"A":"丘","B":"灯台","C":"港","D":"駅"}},
+  {"op":"promote","id":"place"},
+  {"op":"new","id":"like","ports":{"A":"虹"},"ink":{"仮名":"好き"},"watch":"A"},
+  {"op":"join","id":"like","at":"A","to":["place","A"],"spin":0,"why":"最初の虹"},
+  {"op":"fill","id":"like","ports":{"B":"サンマ"},"why":"光る肌を思い出す"},
+  {"op":"join","id":"like","at":"B","to":["place","C"],"spin":1,"why":"港でよく食べた。今はこちらを辿る","keep":true}
+]

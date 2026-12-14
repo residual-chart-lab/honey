@@ -1,0 +1,6 @@
+*.db*
+*.sqlite*
+__pycache__/
+core*.json
+private/
+*.zip

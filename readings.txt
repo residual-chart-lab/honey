@@ -1,0 +1,37 @@
+BACDCA swept [0, 7] pose ABCD
+BCADCA swept [0, 7] pose ABCD
+- 0 0 B B
+A 0 0 B B
+B 1 1 B B
+AB 3 0 C B
+C -1 -1 B B
+AC 0 0 B B
+BC -1 2 B C
+ABC 3 3 C C
+D 1 1 B B
+AD -3 0 D B
+BD 1 1 B B
+ABD 0 0 B B
+CD 2 -1 C B
+ACD 3 3 C C
+BCD 2 2 C C
+ABCD 6 6 D D
+DACDCDBA swept [0, 9] pose ADBC
+DCADCDBA swept [0, 9] pose ADBC
+- 0 0 D D
+A -1 -1 D D
+B 1 1 D D
+AB -1 2 D B
+C -1 -1 D D
+AC -1 -1 D D
+BC -2 -2 C C
+ABC -1 -1 D D
+D 0 0 D D
+AD -1 -1 D D
+BD 1 1 D D
+ABD 2 2 B B
+CD 3 3 B B
+ACD 5 5 C C
+BCD 4 4 B B
+ABCD 8 8 D D
+15/15 isolated
